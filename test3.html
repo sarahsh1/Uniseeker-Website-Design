@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> UniSeeker </title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,inital-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="css3new.css">
+        <link rel="icon" href="icon.png" type="image/icon type">
+      </head>
+    <body>
+        
+        <section class ="showcase">
+          <header>
+            <div class="toggle"></div>
+            <h2> UNI SEEKER </h2> 
+            <div class="loginbutton">
+              <a href="login.html" style="align-items: right; text-align: right; justify-content: right; justify-items: right;"> Log In </a>
+            </div>
+          </header>
+          
+          
+          <video src="vid.mp4" muted loop autoplay></video>
+
+          <div class="overlay"></div>
+          
+          <div class="text">
+            <h3> Searching for the </h3>
+            <h2> perfect university? </h2>
+            <p> Welcome to Uni Seeker - personalized universities at your fingertips. </p>
+            <a href="start.html"> Start your journey </a>
+          </div>
+        </section>
+          <div class="menu">
+            <ul>
+              <li><a href="test3new.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="login.html">LOG IN</a></li>
+            </ul>
+          </div>
+        
+
+          <script>
+              const menuToggle = document.querySelector('.toggle');
+              const showcase = document.querySelector('.showcase');
+
+              menuToggle.addEventListener('click', () => {
+              menuToggle.classList.toggle('active');
+              showcase.classList.toggle('active');})
+            </script>
+    </body>
+</html>

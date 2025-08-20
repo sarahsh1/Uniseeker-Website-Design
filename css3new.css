@@ -1,0 +1,275 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;1,500&family=Poppins:ital,wght@0,300;0,400;1,300&display=swap');
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+header{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 40px 100px;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+}
+.red {
+  background: yellow;
+
+
+}
+.showcase {
+  position: absolute;
+  right: 0;
+  width: 100%;
+  min-height: 100vh;
+  padding: 100px;
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  align-items: center;
+  color: #fff;
+  transition: 0.5s;
+  z-index: 2;
+  transition-delay: 250ms;
+
+}
+
+.showcase.active{
+  left: 200px;
+}
+
+.showcase video{
+  position: absolute;
+  top:0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  opacity: 0.9;
+}
+
+.toggle{
+  position: relative;
+  width: 60px;
+  height: 60px;
+  background: url('menu.png');
+  background-repeat: no-repeat;
+  background-size: 30px;
+  background-position: center;
+  cursor: pointer;
+}
+
+.toggle.active
+{
+  background: url('close.png');
+  background-repeat: no-repeat;
+  background-size: 25px;
+  background-position: center;
+  cursor: pointer;
+}
+
+.text{
+  position: relative;
+  z-index: 10;
+}
+
+.text h2{
+  font-size: 4em;
+  line-height: 1em;
+  color: #fff;
+}
+
+.text h3{
+  font-size: 2em;
+}
+
+.text p{
+  font-size: 1.1em;
+  margin: 20px 0;
+  font-weight: 400;
+
+}
+
+.text a{
+  display: inline-block;
+  font-size: 1em;
+  background: #fff;
+  padding: 10px 30px;
+  text-decoration: none;
+  color: #063970;
+  font-weight: bold;
+  margin-top: 10px;
+  transition: 0.2s;
+}
+
+.text a:hover{
+  background-color: #063970;
+  color: white;
+}
+
+.overlay{
+  position: absolute;
+  top:0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #5a728b;
+  mix-blend-mode: overlay;
+}
+
+.overlay2{
+  position: absolute;
+  top:0;
+  left: 0;
+  /* width: 100%;
+  height: 100%; */
+  background: #9eb9d6;
+  mix-blend-mode: overlay;
+}
+.overlay3{
+  position: absolute;
+  top:0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: #04264a;
+  mix-blend-mode: overlay;
+}
+
+.menu{
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 200px;
+  height: 100%;
+  display: flex;
+  padding: 40px 50px;
+  background-color: #063970;
+  transition: 0.5s;
+  transition-delay: 250ms;
+}
+.menu ul{
+  position: relative;
+}
+.menu ul li{
+  list-style: none;
+  line-height: 3em;
+}
+.menu ul li a{
+  text-decoration: none;
+  font-size: 20px;
+  color: #fff;
+}
+.menu ul li a:hover{
+  color: rgb(162, 162, 181);
+}
+
+/* ABOUT US PAGE */
+
+.about{
+  right: 0;
+  padding: 100px;
+  color: #063970;
+  margin-right: 20%;
+  text-align: left;
+}
+
+.aboutbg{
+  background-image: url(img.jpg);
+  float: right;
+}
+
+.about h1{
+  font-size: 50px;
+  text-align: left;
+  line-height: 2em;
+}
+
+.about p{
+  text-align: left;
+}
+
+.login{
+  position: relative;
+  z-index: 10;
+  color:#fff;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  font-size: 25px;
+  width: 300px;
+  height: 300px;
+  border-radius: 8px;
+}
+
+.sub{
+  display: inline-block;
+  font-size: 20px;
+  background: #fff;
+  padding: 5px 20px;
+  text-decoration: none;
+  color: #063970;
+  margin-top: 10px;
+  transition: 0.2s;
+  border-radius: 4px;
+}
+.sub:hover{
+  background-color: #063970;
+  color: white;
+
+}
+.video-container {
+  height: 300px;
+  width: 300px;
+  position: relative;
+  padding: 80px 0;
+}
+
+.video-container video {
+width: 100%;
+height: 100%;
+object-fit: cover;
+position: absolute;
+opacity: 0.7;
+border-radius: 8px;
+}
+
+.loginbutton a{
+  /* align-items: right;
+  text-align: right;
+  justify-content: right;
+  justify-items: right; */
+  display: inline-block;
+  font-size: 1em;
+  background:#fff; 
+  padding: 5px 20px;
+  text-decoration: none;
+  color: #063970;
+  font-weight: bold;
+  font-size: 15px;
+  border-radius: 10px;
+  margin-top: 10px;
+  transition: 0.2s;
+}
+
+.loginbutton {
+  margin-left: auto; 
+}
+
+.loginbutton a:hover{
+  background-color: #063970;
+  color:white;
+}
+
+#textbox{
+  width: 300px;
+  height: 40px;
+  font-size: 25px;
+}
+
+

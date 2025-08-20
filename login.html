@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> UniSeeker - Log In </title>
+        <meta name="viewport" content="width=device-width,inital-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="css3new.css">
+        <link rel="icon" href="icon.png" type="image/icon type">
+    </head>
+    <body>
+        
+        <section class ="showcase">
+            <header>
+              <div class="toggle"></div>
+              <h2> UNI SEEKER </h2>
+            </header>
+            <div class="overlay3"></div>
+            
+            <div class="video-container">
+                <video autoplay muted loop>
+                    <source src="vid2.mp4" type="video/mp4" />
+                </video>
+            
+            <div class="login"> 
+                <form>    
+                    <label> user </label>
+                    <input type="text" required> <br>
+                    <label> pass </label>
+                    <input type="password" required> 
+                    <br>
+                    <button> Log In </button>
+
+                </form>
+                </div>
+            </div>
+        </div>
+          </section>
+            <div class="menu">
+              <ul>
+                <li><a href="test3new.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">LOG IN</a></li>
+              </ul>
+            </div>
+          
+  
+            <script>
+                const menuToggle = document.querySelector('.toggle');
+                const showcase = document.querySelector('.showcase');
+  
+                menuToggle.addEventListener('click', () => {
+                menuToggle.classList.toggle('active');
+                showcase.classList.toggle('active');})
+              </script>
+
+              
+        
+    </body>
+</html>

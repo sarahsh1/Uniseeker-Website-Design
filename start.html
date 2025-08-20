@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Start Now </title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,inital-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="css3.css">
+        <link rel="icon" href="icon.png" type="image/icon type">
+      </head>
+    <body>
+        <script>
+          var x= prompt("Enter your first name");
+          var y= prompt("Enter your last name");
+          document.write("<span class=red>"+"Welcome to our Website "+x+" "+y+"</span>");
+        </script>
+        <section class ="showcase">
+          <header>
+            <div class="toggle"></div>
+            <h2> UNI SEEKER </h2> 
+          </header>
+
+          <div class="overlay4"></div>
+          
+          
+            <div class="text">
+              <div class="box">
+                <form id="form">
+                <h1 style="font-size: 20px;"> Enter your </h1>
+                <h3> GPA/Percentage: </h3>
+                  <input id="textbox" type="text" id="gpaperc" required> <br>
+                  <input type="radio" id="gpa" value="GPA" name="enter1" checked>
+                  <label for="gpa">GPA</label>
+                  <input type="radio" id="percent" value="Percentage" name="enter1">
+                  <label for="percent">Percentage</label><br><br>
+       
+                    <h1 id="second"> Select desired </h1>
+                    <h3> Field of Study: </h3>
+                    <select required>
+                      <option hidden selected value=""> Select Field...</option>
+                      <option value="it"> Information Technology </option>
+                      <option value="bank"> Banking and Finance </option>
+                      <option value="busi"> Business Studies </option>
+                      <option value="law"> Law </option>
+                    </select> 
+                    <br> <br>
+
+                    <h3> Location: </h3>
+                    <select required>
+                      <option hidden selected value=""> Select Location...</option>
+                      <option value="riffa"> Riffa </option>
+                      <option value="sakhir"> Sakhir </option>
+                      <option value=manama"> Manama </option>
+                    </select> 
+                    <br> <br>
+                    <button id="submit">  Get Results! </button>
+                  </form>
+                </div>
+
+                <span id = "display_message"></span>
+              
+            </div>
+        </section>
+          <div class="menu">
+            <ul>
+              <li><a href="test3new.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="login.html">LOG IN</a></li>
+            </ul>
+          </div>
+
+          
+
+          <script>
+              const menuToggle = document.querySelector('.toggle');
+              const showcase = document.querySelector('.showcase');
+
+              menuToggle.addEventListener('click', () => {
+              menuToggle.classList.toggle('active');
+              showcase.classList.toggle('active');})
+
+              function show() {
+                  var input = document.getElementById("userInput").value;
+                  document.innerHTML = ""
+              }
+              
+
+             
+              
+            </script>
+
+    </body>
+</html>

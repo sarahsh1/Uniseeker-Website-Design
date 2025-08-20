@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Start Now </title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width,inital-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="css3new.css">
+        <link rel="icon" href="icon.png" type="image/icon type">
+      </head>
+    <body>
+        
+        <section class ="showcase">
+          <header>
+            <div class="toggle"></div>
+            <h2> UNI SEEKER </h2> 
+          </header>
+
+          <div class="overlay4"></div>
+          
+          
+            <div class="text">
+              
+                <form action="" id="form">
+                <div class="box">
+                    <div class="qn 1">
+                        <h1 style="font-size: 20px;"> Enter your </h1>
+                        <h3> GPA/Percentage: </h3>
+                            <input id="textbox" type="text" required/> <br>
+                            <input type="radio" id="gpa" value="GPA" name="enter1" checked>
+                            <label for="gpa">GPA</label>
+                            <input type="radio" id="percent" value="Percentage" name="enter1">
+                            <label for="percent">Percentage</label><br><br>
+                    </div>
+
+                    <div class="qn 2">
+                    <h1 style="font-size: 20px;"> Select desired </h1>
+                    <h3> Field of Study: </h3>
+                    <select required>
+                      <option hidden selected> Select Field...</option>
+                      <option value="it"> Information Technology </option>
+                      <option value="bank"> Banking and Finance </option>
+                      <option value="busi"> Business Studies </option>
+                      <option value="law"> Law </option>
+                    </select> 
+                    <br> <br>
+                    </div>
+
+                    <div class="qn 3">
+                        <h1 style="font-size: 20px;"> Choose suitable </h1>
+                        <h3> Location: </h3>
+                        <select required>
+                        <option hidden selected> Select Location...</option>
+                        <option value="it"> Riffa </option>
+                        <option value="bank"> Sakhir </option>
+                        <option value="busi"> Manama </option>
+                        </select> 
+                        <br> <br>
+                    </form>
+                    </div>
+                    <button type="button" id="next">Next</button>
+                    <input type="submit" id="submit" value="Get Results!">
+            </div>
+
+        </section>
+          <div class="menu">
+            <ul>
+              <li><a href="test3new.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="login.html">LOG IN</a></li>
+            </ul>
+          </div>
+
+            <script src="//ajax.googleapis.com/ajax/libs/jquery/1.11.1/jquery.min.js"></script>
+            <script>
+              const menuToggle = document.querySelector('.toggle');
+              const showcase = document.querySelector('.showcase');
+
+              menuToggle.addEventListener('click', () => {
+              menuToggle.classList.toggle('active');
+              showcase.classList.toggle('active');})
+
+              $("#next").click(function () {
+                
+                    var current = $(".qn:visible"),
+                        total = $(".qn").length,
+                        last = $(".qn:last");
+                    $(current).next().show();
+                    $(current).hide();
+                    if ($(current).next().is(last)) {//check if it is last question
+                        $("#next").hide();
+                        $("input[type='submit']").show();
+                    }
+                });
+
+              
+            </script>
+
+
+    </body>
+</html>

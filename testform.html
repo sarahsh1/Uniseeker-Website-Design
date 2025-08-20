@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+  <head lang="en">
+  <meta charset="UTF-8">
+  </head>
+<body>
+
+  <form id="form">
+    <label><b>Enter your GPA: </b></label>
+    <input type="text" name="message" id="user_input"> <br>
+    <label> Select your location </label>
+    <select id="input2">
+      <option id="riffa"> Riffa </option>
+      <option id="muharraq"> Muharraq </option>
+      <option id="saar"> Saar </option>
+    </select>
+    <input type="submit" onclick="showInput();"><br/>
+    <p> Your Information: </p>
+  </form>
+
+  <p><span id='display'></span></p>
+
+
+  <script language="JavaScript">
+    function showInput() {
+            document.write("Your GPA: ");
+            document.getElementById('display').innerHTML = document.getElementById("user_input").value;
+            document.write("Your Location: ");
+            document.getElementById('display').innerHTML = document.getElementById("input2").value;
+        }
+  </script>
+</body>
+</html>
